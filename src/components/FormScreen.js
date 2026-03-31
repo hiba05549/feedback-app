@@ -1,5 +1,6 @@
 import { useState } from "react";
 import EmojiRow from "./EmojiRow";
+import  styles from "../styles";
 
 export default function FormScreen({ onSubmit }) {
   const [ratings, setRatings] = useState({ travail: null, temps: null, service: null });

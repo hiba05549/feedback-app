@@ -1,3 +1,6 @@
+import React from "react";
+import styles from "../styles"; // path حسب مكان EmojiRow.js
+
 const EMOJIS = [
   { label: "Mauvais", emoji: "😡", value: 1, color: "#ef4444" },
   { label: "Moyen", emoji: "😕", value: 2, color: "#f97316" },

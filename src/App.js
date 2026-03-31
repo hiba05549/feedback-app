@@ -1,7 +1,7 @@
 
-import FeedbackForm from "./ServiceEvaluation"
-import api from "./api";
-import Dashboard from "./components/Dashboard";
+import FeedbackForm from "./ServiceEvaluation";
+
+
 function App(){
 return(
 <div>
